@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 332" role="img" aria-labelledby="title desc">
+<title id="title">One-hour storage and rooftop PV</title>
+<desc id="desc">PV self-consumption rises from 82.54 to 85.48 percent. Project NPV increases from 369.8 to 418.3 thousand CNY.</desc>
+<rect width="1080" height="332" rx="22" fill="#102938"/>
+<path d="M540 36V296" stroke="#315061"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#f5fbff" font-size="21">
+<g transform="translate(44 0)">
+<text y="54" font-size="26" font-weight="600">Year 1 PV self-consumption</text>
+<text y="88" fill="#70e2be">+2.94 percentage points</text>
+<g transform="translate(0 143)">
+<text>PV only</text>
+<text x="452" text-anchor="end" font-weight="600">82.54%</text>
+<rect y="15" width="452" height="13" rx="6" fill="#264455"/>
+<rect y="15" width="373.08" height="13" rx="6" fill="#9fbfdc"/>
+</g>
+<g transform="translate(0 219)">
+<text>PV + storage</text>
+<text x="452" text-anchor="end" font-weight="600">85.48%</text>
+<rect y="15" width="452" height="13" rx="6" fill="#264455"/>
+<rect y="15" width="386.37" height="13" rx="6" fill="#70e2be"/>
+</g>
+<text y="294" font-size="17" fill="#abc5d4">Scale from 0% to 100%</text>
+</g>
+<g transform="translate(584 0)">
+<text y="54" font-size="26" font-weight="600">Project NPV at 8%</text>
+<text y="88" fill="#70e2be">+CNY 48.5 thousand</text>
+<g transform="translate(0 143)">
+<text>PV only</text>
+<text x="452" text-anchor="end" font-weight="600">CNY 369.8k</text>
+<rect y="15" width="452" height="13" rx="6" fill="#264455"/>
+<rect y="15" width="334.30" height="13" rx="6" fill="#9fbfdc"/>
+</g>
+<g transform="translate(0 219)">
+<text>PV + storage</text>
+<text x="452" text-anchor="end" font-weight="600">CNY 418.3k</text>
+<rect y="15" width="452" height="13" rx="6" fill="#264455"/>
+<rect y="15" width="378.14" height="13" rx="6" fill="#70e2be"/>
+</g>
+<text y="294" font-size="17" fill="#abc5d4">Scale from CNY 0 to CNY 500 thousand</text>
+</g>
+</g>
+</svg>
