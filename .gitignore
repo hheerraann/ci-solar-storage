@@ -5,3 +5,9 @@
 !/CASE_STUDY.md
 !/NOTICE.md
 !/comparison.svg
+!/screenshots/
+/screenshots/*
+!/screenshots/overview.png
+!/screenshots/dispatch.png
+!/screenshots/sensitivity.png
+!/screenshots/finance.png

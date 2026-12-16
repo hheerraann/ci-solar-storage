@@ -1,5 +1,20 @@
 # 工商业光储投资模型
 
+从 15 分钟负荷曲线出发，模拟储能充放电，跟踪电费变化，再核算项目、资本金和股东回报。
+
+[English](README.md) · [案例分析](CASE_STUDY.md)
+
+[![项目概览、累计税后现金流及月度光伏自用率](screenshots/overview.png)](screenshots/overview.png)
+
+*点击图片查看大图。截图采用独立模拟负荷，配置为 900 kWp 光伏和 300 kW / 300 kWh 储能，下方案例另用实际负荷测算。*
+
+| **日内调度** | **收益率敏感性** | **财务勾稽** |
+| --- | --- | --- |
+| [![日内调度](screenshots/dispatch.png)](screenshots/dispatch.png) | [![收益率敏感性](screenshots/sensitivity.png)](screenshots/sensitivity.png) | [![财务勾稽](screenshots/finance.png)](screenshots/finance.png) |
+| 查看 17:00 光伏、储能和电网如何共同供电。 | 对比光伏 EPC 单价、装机规模和自用电价对 IRR 的影响。 | 核对建设期及 20 个运营年度的九项财税勾稽。 |
+
+## 案例分析 · 1 MWp 工商业屋顶光伏
+
 给 1 MWp 屋顶光伏配一套 250 kW / 250 kWh 的储能，能多创造多少价值？
 
 我用华南某工商业项目全年的 35,040 个负荷时段，对比仅光伏与光储联合方案。储能优先吸收光伏余电，也允许在低价时段从电网充电，在高价时段向厂区负荷放电。

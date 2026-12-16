@@ -1,5 +1,20 @@
 # C&I Solar + Storage Investment Model
 
+Follow a 15-minute load profile through battery dispatch, electricity bills and cash flows to see how returns differ for the project, equity investors and shareholders.
+
+[中文介绍](README.zh-CN.md) · [Read the case study](CASE_STUDY.md)
+
+[![Dashboard with cumulative after-tax cash flows and monthly PV self-consumption](screenshots/overview.png)](screenshots/overview.png)
+
+*Select any image to enlarge it. The screenshots use a synthetic load profile with 900 kWp of PV and a 300 kW / 300 kWh battery. The case below uses a separate site load profile.*
+
+| **Battery dispatch** | **IRR sensitivity** | **Financial checks** |
+| --- | --- | --- |
+| [![Battery dispatch](screenshots/dispatch.png)](screenshots/dispatch.png) | [![IRR sensitivity](screenshots/sensitivity.png)](screenshots/sensitivity.png) | [![Financial checks](screenshots/finance.png)](screenshots/finance.png) |
+| See how PV, storage and the grid share the load at 17:00. | Vary PV cost, array size and the value of self-consumed power. | Check nine financial and tax balances across 21 periods. |
+
+## Case study · 1 MWp commercial rooftop PV
+
 **What does a one-hour battery add to a 1 MWp rooftop solar project?**
 
 I used a year of 15-minute load data to compare two designs for a commercial site in southern China. With a 250 kW / 250 kWh battery, the site used more of its solar generation. The after-tax project IRR rose by just **0.075 percentage points**, calculated before rounding.
